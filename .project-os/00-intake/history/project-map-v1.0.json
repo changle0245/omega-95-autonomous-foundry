@@ -1,0 +1,13 @@
+{
+  "boundary_status": "CONFIRMED",
+  "candidates": [
+    {
+      "id": "CAND-001",
+      "name": "OMEGA 9.5 Autonomous Software Foundry",
+      "relationship": "standalone_experiment",
+      "status": "PRIMARY",
+      "source": "User explicitly requested: 开始 9.5 级"
+    }
+  ],
+  "unresolved_overlaps": []
+}

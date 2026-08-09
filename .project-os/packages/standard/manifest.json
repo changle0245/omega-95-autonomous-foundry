@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "compile_id": "CMP-AC64ACDC4D82",
+  "profile": "standard",
+  "generated_at": "2026-08-09T10:27:52+00:00",
+  "policy_version": "0.2.0-prototype",
+  "concept_version": "1.0",
+  "readiness_status": "VALIDATION_READY",
+  "implementation_authorized": false,
+  "contents": [
+    "02-research/evidence-register.csv",
+    "02-research/research-brief.md",
+    "03-validation/assumption-register.csv",
+    "03-validation/experiment-register.csv",
+    "03-validation/feasibility.json",
+    "03-validation/validation-results.json"
+  ],
+  "blockers": []
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 2,
+  "policy_version": "0.2.0-prototype",
+  "updated_at": "2026-08-09T11:21:30+00:00",
+  "current_stage": "validation",
+  "concept_status": "CONFIRMED_WITH_ASSUMPTIONS",
+  "evidence_status": "PASS",
+  "readiness_status": "VALIDATION_READY",
+  "selected_package_profile": "standard",
+  "gates": {
+    "0": {
+      "status": "PASS",
+      "decision_id": "CONCEPT-V1.0"
+    },
+    "1": {
+      "status": "NOT_TESTED",
+      "decision_id": null
+    },
+    "2": {
+      "status": "NOT_TESTED",
+      "decision_id": null
+    },
+    "3": {
+      "status": "NOT_TESTED",
+      "decision_id": null
+    },
+    "4": {
+      "status": "NOT_TESTED",
+      "decision_id": null
+    },
+    "5": {
+      "status": "NOT_TESTED",
+      "decision_id": null
+    },
+    "6": {
+      "status": "NOT_TESTED",
+      "decision_id": null
+    },
+    "7": {
+      "status": "NOT_TESTED",
+      "decision_id": null
+    }
+  },
+  "implementation_approval": {
+    "status": "NOT_APPROVED",
+    "decision_id": null
+  },
+  "allowed_actions": [
+    "run bounded research",
+    "run pre-registered experiments",
+    "build disposable prototypes"
+  ],
+  "forbidden_actions": [
+    "claim implementation approval",
+    "begin production-intent implementation"
+  ],
+  "next_action": "Preserve the validated synthetic boundary; require a new owner decision before any real-user, paid, regulated or production expansion."
+}

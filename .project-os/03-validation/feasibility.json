@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "spike_ids": [
+    "EXP-LOCAL-001",
+    "EXP-PUBLIC-001",
+    "EXP-WORKFLOW-001"
+  ],
+  "risk_ids": [
+    "RISK-SYNTHETIC-BOUNDARY",
+    "RISK-BROWSER-STORAGE",
+    "RISK-NO-REAL-MULTIREGION"
+  ],
+  "security_owner": "Codex for this disposable experiment; changle0245 before any real-user or production expansion",
+  "delivery_cost_status": "PLAUSIBLE",
+  "blocking_issues": []
+}

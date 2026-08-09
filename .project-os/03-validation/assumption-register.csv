@@ -1,0 +1,5 @@
+assumption_id,claim,importance,uncertainty,status,evidence_ids,next_experiment_id
+ASM-DET-001,A deterministic agent simulator is appropriate for this no-paid-key autonomy experiment,high,low,VALIDATED,EVD-LOCAL-GATE;EVD-PUBLIC-GATE,
+ASM-STORAGE-001,A versioned browser journal is sufficient for synthetic workspace state while workflow state is independently durable,high,medium,VALIDATED_WITH_BOUNDARY,EVD-WORKFLOW;EVD-PUBLIC-GATE,
+ASM-PUBLIC-001,The public deployment contains only synthetic fixtures and needs no secrets,critical,low,VALIDATED,EVD-PUBLIC-GATE;EVD-SUPPLY-CHAIN,
+ASM-TZ-001,Local rendering behavior predicts public hydration behavior,medium,high,REJECTED,EVD-LIVE-DEFECT,EXP-PUBLIC-001

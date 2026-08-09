@@ -1,0 +1,12 @@
+node_modules
+.next
+.vercel
+coverage
+playwright-report
+test-results
+*.log
+*.tsbuildinfo
+.env
+.env.local
+.DS_Store
+/.swc

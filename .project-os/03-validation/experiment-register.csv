@@ -1,0 +1,4 @@
+experiment_id,assumption_id,status,primary_metric,pass_threshold,fail_threshold,owner,result,decision_id
+EXP-LOCAL-001,ASM-DET-001,PASS,automated acceptance cases passed,124/124,any required failure,Codex,124/124 after deterministic UTC regression was added,DEC-VALIDATION-OMEGA-001
+EXP-PUBLIC-001,ASM-PUBLIC-001,PASS,public browser journeys passed,20/20,any repeatable application failure,Codex,20/20 on Chromium desktop and WebKit mobile,DEC-VALIDATION-OMEGA-001
+EXP-WORKFLOW-001,ASM-STORAGE-001,PASS,durable workflow completion and post-deploy lookup,completed and queryable,failed/cancelled/missing after deployment,Codex,completed and remained queryable after replacement deployment,DEC-VALIDATION-OMEGA-001

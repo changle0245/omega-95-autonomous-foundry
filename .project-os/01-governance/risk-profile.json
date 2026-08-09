@@ -1,0 +1,18 @@
+{
+  "tier": "STANDARD",
+  "reasons": [
+    "Publicly hosted and maintained software experiment",
+    "Exercises security, tenancy, automation and deployment behavior",
+    "Uses no real users, money, sensitive data or production infrastructure"
+  ],
+  "data_sensitivity": "Synthetic public fixtures only",
+  "irreversible_actions": [],
+  "human_review_required": true,
+  "domain_accountability": null,
+  "required_reviews": [
+    {
+      "review": "Owner review before any real-user, paid, regulated or production expansion",
+      "status": "REQUIRED_FOR_EXPANSION"
+    }
+  ]
+}

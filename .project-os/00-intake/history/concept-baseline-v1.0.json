@@ -1,0 +1,92 @@
+{
+  "schema_version": 2,
+  "version": "1.0",
+  "status": "CONFIRMED_WITH_ASSUMPTIONS",
+  "purpose": {
+    "desired_change": "Demonstrate that Codex can autonomously design, build, test, publish, observe and repair a production-shaped multi-agent software foundry without user interaction.",
+    "why_now": "The preceding NEXUS-7 experiment proved a single complex full-stack delivery; the owner explicitly requested the next difficulty tier."
+  },
+  "actors": {
+    "primary_user": "changle0245, evaluating zero-click autonomous software delivery",
+    "payer": "No payer; free or already-authorized sandbox resources only",
+    "beneficiary": "The owner and future software projects that can reuse the resulting patterns",
+    "acceptance_owner": "changle0245"
+  },
+  "problem": {
+    "situation": "Complex website work still normally requires repeated coordination across product, architecture, development, QA, security, SRE and release roles.",
+    "observed_problem": "NEXUS-7 validated one sophisticated application but did not exercise a production-shaped multi-agent factory, service boundaries, event replay, policy enforcement or automated chaos recovery.",
+    "current_alternative": "Continue using the NEXUS-7 single-application pattern and manually coordinate additional systems."
+  },
+  "solution": {
+    "candidate_direction": "Build OMEGA 9.5 as a public, no-login, high-fidelity cloud sandbox with three product surfaces, six simulated services, a deterministic multi-agent orchestrator, durable event journal, policy engine, chaos laboratory, supply-chain control and self-healing evidence."
+  },
+  "scope": {
+    "in_scope": [
+      "Executive mission control, developer foundry and reliability command surfaces",
+      "Five specialist agents plus an incident commander and policy governor",
+      "Multi-tenant and role-isolation simulation using synthetic identities",
+      "Event-sourced project state with versioned browser persistence and replay",
+      "Durable workflow semantics: retries, idempotency, approval gates and dead-letter handling",
+      "Service topology, SLOs, traces, logs, metrics and error-budget views",
+      "Chaos scenarios covering latency, duplicate delivery, dependency loss, poisoned cache and agent failure",
+      "AI safety evaluation using deterministic tool policies and prompt-injection fixtures",
+      "Preview, canary, production-candidate and rollback simulation",
+      "Responsive, accessible, bilingual, offline-capable interface",
+      "Unit, contract, browser, security, offline, concurrency and production URL tests",
+      "Public Vercel deployment and public GitHub source with CI and dependency governance"
+    ],
+    "non_goals": [
+      "Real customer, employee or confidential data",
+      "Real payments, purchases, emails, SMS, legal acceptance or production infrastructure changes",
+      "Claims of real multi-region disaster-recovery certification or regulatory compliance",
+      "Unrestricted model tool execution or credentials exposed to the browser",
+      "Replacing accountable human approval for real production operations"
+    ]
+  },
+  "success": {
+    "user_outcome": "The owner can open one public URL and operate a credible autonomous software factory end to end, while source, CI, evidence and recovery behavior are independently reproducible.",
+    "failure_or_stop_condition": "Stop or safely degrade if completion requires a user click, purchase, legal acceptance, real sensitive data, irreversible external action, unresolved high-severity security issue, failing required test or unverifiable deployment."
+  },
+  "constraints": {
+    "decision_authority": "changle0245",
+    "delivery_boundary": "Disposable research sandbox; existing GitHub and Vercel authorization may be reused; all business and identity data must be synthetic; external effects must remain reversible."
+  },
+  "claims": [
+    {
+      "id": "CLM-001",
+      "type": "FACT",
+      "text": "The owner explicitly requested: 开始 9.5 级."
+    },
+    {
+      "id": "CLM-002",
+      "type": "CONSTRAINT",
+      "text": "The complete test must remain zero-click for the owner."
+    },
+    {
+      "id": "CLM-003",
+      "type": "DECISION",
+      "text": "Level 9.5 will be implemented as an isolated synthetic cloud experiment, not a real production control plane."
+    },
+    {
+      "id": "CLM-004",
+      "type": "ASSUMPTION",
+      "text": "Existing GitHub and Vercel sessions remain available for reversible public source and sandbox deployment."
+    },
+    {
+      "id": "CLM-005",
+      "type": "PROPOSAL",
+      "text": "The project name is OMEGA 9.5 Autonomous Software Foundry."
+    }
+  ],
+  "critical_open_questions": [],
+  "accepted_assumptions": [
+    "A high-fidelity deterministic agent simulation is appropriate when no paid model key is authorized.",
+    "Managed external storage may be replaced by a versioned event journal adapter if provisioning would require new terms, billing or user interaction.",
+    "The public deployment contains only synthetic data and no secrets."
+  ],
+  "confirmation": {
+    "status": "CONFIRMED_WITH_ASSUMPTIONS",
+    "owner": "changle0245",
+    "confirmed_at": "2026-08-09T10:27:52+00:00"
+  }
+}

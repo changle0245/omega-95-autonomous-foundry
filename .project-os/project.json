@@ -1,0 +1,12 @@
+{
+  "schema_version": 2,
+  "project_id": "PRJ-69D42C5C39BA",
+  "parent_project_id": null,
+  "name": "OMEGA 9.5 Autonomous Software Foundry",
+  "purpose_type": "research",
+  "domain_type": "software",
+  "owner": "changle0245",
+  "decision_authority": "changle0245",
+  "policy_version": "0.2.0-prototype",
+  "created_at": "2026-08-09T10:26:16+00:00"
+}

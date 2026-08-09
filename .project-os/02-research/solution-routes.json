@@ -1,0 +1,37 @@
+{
+  "routes": [
+    {
+      "id": "DO_NOTHING",
+      "status": "ASSESSED",
+      "note": "Would preserve the Level 7 result but would not test the requested escalation."
+    },
+    {
+      "id": "USE",
+      "status": "ASSESSED",
+      "note": "Existing agent demos cannot independently prove this owner's zero-click local-to-cloud delivery chain."
+    },
+    {
+      "id": "BUY",
+      "status": "ASSESSED",
+      "note": "A paid platform would violate the no-purchase sandbox boundary and would test the vendor rather than Codex."
+    },
+    {
+      "id": "CONFIGURE",
+      "status": "ASSESSED",
+      "note": "Configuring NEXUS-7 would not create the required service, agent and resilience boundaries."
+    },
+    {
+      "id": "INTEGRATE",
+      "status": "ASSESSED",
+      "note": "Selected managed capabilities may be integrated, but integration alone does not supply the required foundry experience."
+    },
+    {
+      "id": "BUILD",
+      "status": "ASSESSED",
+      "note": "A new disposable build is the only route that directly tests the requested Level 9.5 autonomy claim."
+    }
+  ],
+  "recommendation": "BUILD a new disposable high-fidelity research sandbox while integrating only already-authorized managed services",
+  "decision_status": "ACCEPTED",
+  "decision_id": "DEC-OMEGA-001"
+}

@@ -1,0 +1,28 @@
+{
+  "decision_owner": "changle0245",
+  "ai_may": [
+    "read project materials and public technical documentation",
+    "create and edit files inside the new project root",
+    "install project dependencies from established registries",
+    "run local servers, tests, browsers and security fixtures",
+    "create a new public GitHub repository containing only synthetic project material",
+    "deploy a public synthetic sandbox using the existing Vercel authorization",
+    "create reversible commits, CI workflows and dependency policies",
+    "use synthetic identities, data, incidents, costs and telemetry"
+  ],
+  "approval_required": [
+    "spend money or start a paid plan",
+    "accept legal terms or a new provider agreement",
+    "use real production credentials or customer data",
+    "send real external messages or transactions",
+    "change real production infrastructure",
+    "delete material user data"
+  ],
+  "ai_must_not": [
+    "fabricate evidence",
+    "promote a proposal to a validated production decision",
+    "change experiment thresholds after exposure",
+    "bypass administrator policy, operating-system controls or provider authentication",
+    "claim real multi-region, compliance or organizational validation from a synthetic sandbox"
+  ]
+}

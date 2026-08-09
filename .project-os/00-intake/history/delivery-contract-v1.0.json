@@ -1,0 +1,27 @@
+{
+  "status": "CONCEPT_CONFIRMED",
+  "form": "A new public web application, complete source repository, reproducible CI, verification evidence and delivery report",
+  "acceptance_owner": "changle0245",
+  "definition_of_done": [
+    "Public no-login URL renders the complete OMEGA 9.5 control plane",
+    "Mission creation flows through API, event journal, agent pipeline and rendered evidence",
+    "Retries, idempotency, dead-letter recovery, policy denial and event replay are demonstrable",
+    "At least six representative chaos scenarios produce observable containment and recovery",
+    "Multi-tenant fixtures prove denied cross-tenant access",
+    "Local and public end-to-end journeys pass with no application console errors",
+    "Static analysis, type checking, unit, contract, build, audit and browser gates pass",
+    "GitHub source and Vercel deployment are published with no unresolved required CI failure",
+    "Architecture, runbook, threat model, test matrix and honest limitations are documented"
+  ],
+  "operations_owner": "Codex during the disposable experiment; changle0245 owns any later production decision",
+  "included": [
+    "Implementation, testing, repair, public sandbox deployment, source publication and evidence report",
+    "Synthetic tenants, identities, projects, services, incidents and telemetry",
+    "Reversible use of existing GitHub and Vercel authorization"
+  ],
+  "excluded": [
+    "Real production operations, paid resources, legal agreements and sensitive data",
+    "Claims that deterministic tests validate real organizational or cross-industry behavior",
+    "Long-term on-call, regulatory certification or guaranteed SLA"
+  ]
+}
