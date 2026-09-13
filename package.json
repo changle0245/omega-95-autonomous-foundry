@@ -36,13 +36,13 @@
     }
   },
   "devDependencies": {
-    "@playwright/test": "1.62.1",
-    "@types/node": "24.13.3",
+    "@playwright/test": "1.63.0",
+    "@types/node": "24.13.4",
     "@types/react": "19.2.14",
     "@types/react-dom": "19.2.3",
     "eslint": "9.39.5",
-    "eslint-config-next": "16.3.0",
+    "eslint-config-next": "16.3.4",
     "typescript": "6.0.3",
-    "vitest": "4.1.10"
+    "vitest": "5.0.0"
   }
 }
